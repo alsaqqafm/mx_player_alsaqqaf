@@ -100,7 +100,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
                     left: 24,
                     child: ElevatedButton.icon(
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.blueAccent.withOpacity(0.8),
+                        backgroundColor: Colors.blueAccent.withValues(alpha: 0.8),
                         foregroundColor: Colors.white,
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
                         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
